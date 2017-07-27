@@ -16,12 +16,12 @@ Welcome to the lemonade wiki!
   * [Moving Beyond Pain](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.7.xml)
   * [bell hooks vs. Beyonce](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.8.xml)
   * [On 'Jackson Five Nostrils,' Creole vs. 'Negro' and Beefing Over Beyoncé's 'Formation'](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.9.xml)
-  * [Beyoncé’s Lemonade Is Black Woman Magic]
+  * [Beyoncé’s Lemonade Is Black Woman Magic](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.10.xml)
   * [Beywatch](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.11.xml)
-  * [Beyoncé Performs During the Pepsi Super Bowl 50 Halftime Show]
+  * [Beyoncé Performs During the Pepsi Super Bowl 50 Halftime Show](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.12.xml)
   * [Teaching My Mother How to Give Birth](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.13.xml)
   * [Ever is Over All](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.14.xml)
   * [The Wrath of the Beyhive](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.15.xml)
 * Sample Crosswalks
   * [Ever is Over All](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.14.crosswalk.xml)
-  * [Record 2]
+  * [How to Make Lemonade](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.3.crosswalk.xml)
