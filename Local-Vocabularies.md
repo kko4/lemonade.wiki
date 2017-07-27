@@ -16,14 +16,9 @@ The song element is notable because the local vocabulary was effectively predete
 * **Formation**
 
 ### albumRelation
-There is a controlled list of terms for the albumRelation to dictate how the object is related to the album.
-
+The albumRelation element indicates how an item in the collection is related to the _Lemonade_ album.  In selecting this vocabulary, we tried to keep in mind the potential for expanding the collection.  We chose terms that we felt could be broadly applied to other information resources.  We limited the occurrence of this element to one entry in the hopes of reducing potential confusion and encouraging record creators to choose the best or most relevant descriptor for any given item.
 * **Original Work**: The album and any additional original works, like a visual album.
-
 * **Derivative Work**: Any new creations using pieces from the original work(s).
-
 * **Critique**: A comment on the original work(s).
-
 * **Inspiration**: A work that inspired an aspect of the original work(s).
-
 * **Independent**: Any work that is indirectly related to the original work(s).
