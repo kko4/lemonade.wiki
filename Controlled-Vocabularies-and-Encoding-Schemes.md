@@ -5,7 +5,7 @@ For each object, at least one subject heading must be used to make the item disc
 All dates use the iso8601 encoding scheme to maintain a consistent format.
 
 ## LC Authorities 
-For each creator and contributor, if possible, LC authorities should be used to not only link together objects within the collection by the same associated persons, but also across the web.
+For each creator and contributor, if possible, LC authorities should be used to not only link together objects by the same associated persons within the collection, but also across the web.
 
 ## Marc Relator Codes
 Creators and contributors should have a controlled and clear association with the object.
