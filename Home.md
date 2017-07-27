@@ -2,6 +2,7 @@ Welcome to the lemonade wiki!
 
 * Collection Overview
 * Our Users
+* [Application Profile](https://github.com/kko4/lemonade/blob/master/lemonadeApplicationProfile.xlsx)
 * [Controlled Vocabularies and Encoding Schemes](https://github.com/kko4/lemonade/wiki/Controlled-Vocabularies-and-Encoding-Schemes)
 * [Local Vocabularies](https://github.com/kko4/lemonade/wiki/Local-Vocabularies)
 * [Schema Considerations](https://github.com/kko4/lemonade/wiki/Schema-Considerations)
