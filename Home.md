@@ -12,10 +12,10 @@ Welcome to the lemonade wiki!
   * [Lemonade (HBO Special)](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.2.xml)
   * [How to Make Lemonade](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.3.xml)
   * [59th Annual Grammy Awards Performance](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.5.xml)
-  * [LibGuide: Beyoncé's 'Lemonade' and Information Resources]
+  * [LibGuide: Beyoncé's 'Lemonade' and Information Resources](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.6.xml)
   * [Moving Beyond Pain](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.7.xml)
   * [bell hooks vs. Beyonce](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.8.xml)
-  * [On 'Jackson Five Nostrils,' Creole vs. 'Negro' and Beefing Over Beyoncé's 'Formation']
+  * [On 'Jackson Five Nostrils,' Creole vs. 'Negro' and Beefing Over Beyoncé's 'Formation'](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.9.xml)
   * [Beyoncé’s Lemonade Is Black Woman Magic]
   * [Beywatch](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.11.xml)
   * [Beyoncé Performs During the Pepsi Super Bowl 50 Halftime Show]
