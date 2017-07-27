@@ -1,6 +1,6 @@
 Welcome to the lemonade wiki!
 
-* Collection Overview
+* Collection Overview(https://github.com/kko4/lemonade/wiki/Collection-Overview)
 * Our Users
 * [Application Profile](https://github.com/kko4/lemonade/blob/master/lemonadeApplicationProfile.xlsx)
 * [Controlled Vocabularies and Encoding Schemes](https://github.com/kko4/lemonade/wiki/Controlled-Vocabularies-and-Encoding-Schemes)
