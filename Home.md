@@ -8,7 +8,7 @@ Welcome to the lemonade wiki!
 * [Schema Considerations](https://github.com/kko4/lemonade/wiki/Schema-Considerations)
 * [Functional Requirements](https://github.com/kko4/lemonade/wiki/Functional-Requirements)
 * Sample Records
-  * [Lemonade]
+  * [Lemonade](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.1.xml)
   * [Lemonade (HBO Special)](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.2.xml)
   * [How to Make Lemonade]
   * [59th Annual Grammy Awards Performance]
