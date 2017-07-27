@@ -1,4 +1,4 @@
-## Local Vocabularies: albumRelation
+### albumRelation
 There is a controlled list of terms for the albumRelation to dictate how the object is related to the album.
 
 * **Original Work**: The album and any additional original works, like a visual album.
