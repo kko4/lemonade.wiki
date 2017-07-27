@@ -7,3 +7,20 @@ Welcome to the lemonade wiki!
 * [Schema Considerations](https://github.com/kko4/lemonade/wiki/Schema-Considerations)
 * [Functional Requirements](https://github.com/kko4/lemonade/wiki/Functional-Requirements)
 * Sample Records
+  * [Lemonade]
+  * [Lemonade (HBO Special)](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.2.xml)
+  * [How to Make Lemonade]
+  * [59th Annual Grammy Awards Performance]
+  * [LibGuide: Beyoncé's 'Lemonade' and Information Resources]
+  * [Moving Beyond Pain](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.7.xml)
+  * [bell hooks vs. Beyonce](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.8.xml)
+  * [On 'Jackson Five Nostrils,' Creole vs. 'Negro' and Beefing Over Beyoncé's 'Formation']
+  * [Beyoncé’s Lemonade Is Black Woman Magic]
+  * [Beywatch](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.11.xml)
+  * [Beyoncé Performs During the Pepsi Super Bowl 50 Halftime Show]
+  * [Teaching My Mother How to Give Birth](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.13.xml)
+  * [Ever is Over All](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.14.xml)
+  * [The Wrath of the Beyhive](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.15.xml)
+* Sample Crosswalks
+  * [Ever is Over All](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.14.crosswalk.xml)
+  * [Record 2]
