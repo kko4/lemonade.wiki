@@ -1,5 +1,3 @@
-# A Breakdown of Lemonade Scheme's Controlled Vocabularies and Encoding Schemes
-
 ## LCSH
 For each object, at least one subject heading must be used to make the item discoverable. Using Library of Congress Subject Headings, the user can find all objects with the same theme without having to make multiple searches with slight changes. 
 
