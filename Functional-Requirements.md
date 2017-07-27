@@ -7,3 +7,29 @@ Second, objects in the collection can be browsed by their relationship to the al
 Objects are also discoverable by their subject headings. Many of the headings overlap, allowing the user to find all items surrounding one particular theme within the album.
 
 Lastly, the collection identifier (lemonade.[ordered number]) allows users to quickly find an object that they use frequently, without having to type out the long title or browse through other materials.
+
+# Search By:
+* Title
+* Name (of creators and contributors)
+* Description (keyword search)
+* Collection Identifier
+* Subject Headings (keyword search)
+
+# Browse By:
+* Title
+* Name (of creators and contributors)
+* Genre/Format/Type
+* Relationship to Album
+* Song
+* Subject Headings
+
+# Limit By:
+* Song
+* Relationship to Album
+* Genre/Format/Type
+
+# Facet By:
+* Song
+* Relationship to Album
+* Genre/Format/Type 
+
