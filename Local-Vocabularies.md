@@ -1,3 +1,7 @@
+We developed four original elements for inclusion in our schema: song, albumRelation, extent, and identifier.  Of these, song and albumRelation have local vocabularies.  We did not create local vocabularies for the extent and identifier elements because these elements were designed to give the record creator more freedom to accurately describe the features of the items in the collection.  
+
+
+
 ### albumRelation
 There is a controlled list of terms for the albumRelation to dictate how the object is related to the album.
 
