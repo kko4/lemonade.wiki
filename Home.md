@@ -10,8 +10,8 @@ Welcome to the lemonade wiki!
 * Sample Records
   * [Lemonade](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.1.xml)
   * [Lemonade (HBO Special)](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.2.xml)
-  * [How to Make Lemonade]
-  * [59th Annual Grammy Awards Performance]
+  * [How to Make Lemonade](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.3.xml)
+  * [59th Annual Grammy Awards Performance](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.5.xml)
   * [LibGuide: Beyoncé's 'Lemonade' and Information Resources]
   * [Moving Beyond Pain](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.7.xml)
   * [bell hooks vs. Beyonce](https://github.com/kko4/lemonade/blob/master/LIS2407_lemonade.8.xml)
